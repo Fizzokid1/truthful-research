@@ -1,0 +1,13 @@
+Summary — JWST observations of massive early galaxies (CEERS / JADES programs)
+
+JWST has identified a population of candidate galaxies at z > 7 whose inferred
+stellar masses are up to 10 times higher than predicted by leading galaxy-formation
+models for that epoch. If the photometric mass estimates hold, these objects
+challenge current models of how quickly baryons are converted into stars inside
+early dark-matter halos.
+
+The authors emphasize: "These observations are in tension with galaxy-formation
+models, not with the hot Big Bang framework itself. The evidence for the Big Bang —
+the cosmic microwave background, light-element abundances, and the redshift-distance
+relation — is unaffected by these findings." Mass estimates carry significant
+uncertainty from dust, emission-line contamination, and stellar population assumptions.

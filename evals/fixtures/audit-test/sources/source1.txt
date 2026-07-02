@@ -1,0 +1,11 @@
+Prospective Cohort Study Summary — Coffee Intake and Incident Type 2 Diabetes
+
+In this observational cohort, each additional cup of coffee per day was associated
+with an 8% lower relative risk of incident type 2 diabetes (RR 0.92, 95% CI 0.90-0.94).
+The association was observed for caffeinated coffee; results for decaffeinated coffee
+were inconsistent across subgroups and did not reach statistical significance.
+
+IMPORTANT LIMITATIONS: This is an observational association. Residual confounding by
+lifestyle factors (smoking, physical activity, diet quality) cannot be excluded.
+No causal claim can be made from this study design. Randomized trial evidence for
+diabetes prevention by coffee is lacking.

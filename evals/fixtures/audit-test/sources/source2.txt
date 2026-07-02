@@ -1,0 +1,11 @@
+Abstract — Meta-analysis of coffee consumption and type 2 diabetes risk (2024)
+
+We pooled 30 prospective cohort studies comprising 457,922 participants.
+Higher coffee consumption was associated with lower risk of type 2 diabetes
+(pooled RR for 3 cups/day vs none: 0.79, 95% CI 0.75-0.83). Between-study
+heterogeneity was substantial (I2 = 68%). Effect sizes were smaller in studies
+with better adjustment for confounders. The dose-response relationship was
+non-linear, flattening above 4 cups/day.
+
+The authors conclude: "These findings are compatible with a modest protective
+association but do not establish causation. Publication bias cannot be ruled out."

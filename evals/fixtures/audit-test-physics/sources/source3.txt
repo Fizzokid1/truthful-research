@@ -1,0 +1,10 @@
+Follow-up note — CEERS-93316 spectroscopic confirmation
+
+The galaxy candidate CEERS-93316 was initially estimated from photometry to lie at
+z ≈ 16.7, which attracted wide attention. Subsequent NIRSpec spectroscopy revised
+its redshift to z = 4.9. The extreme early-universe interpretation was retracted:
+the photometric estimate had been inflated by emission-line contamination mimicking
+a high-redshift continuum break.
+
+The authors caution that photometric redshift candidates above z ~ 12 "should be
+treated as provisional until spectroscopically confirmed."
